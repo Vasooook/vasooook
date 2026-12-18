@@ -5,8 +5,8 @@ Building scalable automation with clean backend logic and API-first architecture
 
 [![Wix Studio](https://img.shields.io/badge/Built%20with-Wix%20Studio-000000?style=flat&logo=wix&logoColor=white)](https://www.wix.com/studio)
 [![Upwork](https://img.shields.io/badge/Available_on-Upwork-brightgreen?style=flat&logo=upwork)](https://www.upwork.com/freelancers/~017752a03bdc66874d)
-[![Website](https://img.shields.io/badge/Website-365jpg.art-orange?style=flat&logo=googlechrome)](https://www.365jpg.art)
-[![Telegram](https://img.shields.io/badge/Telegram-@studio365jpg-blue?style=flat&logo=telegram)](https://t.me/studio365jpg)
+[![Website](https://img.shields.io/badge/Website-wixfull.com-orange?style=flat&logo=googlechrome)](https://www.wixfull.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@wixfullstudio-blue?style=flat&logo=telegram)](https://t.me/wixfullstudio)
 
 ---
 
