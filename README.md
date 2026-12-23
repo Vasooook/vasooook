@@ -1,100 +1,159 @@
-# Hi there, I’m Vasyl
+<div align="center">
 
-**Wix Studio Developer** · **Velo Expert** · **Automation Architect**  
-Building scalable automation with clean backend logic and API-first architecture.
+# Vasyl Symonovych
 
-[![Wix Studio](https://img.shields.io/badge/Built%20with-Wix%20Studio-000000?style=flat&logo=wix&logoColor=white)](https://www.wix.com/studio)
-[![Upwork](https://img.shields.io/badge/Available_on-Upwork-brightgreen?style=flat&logo=upwork)](https://www.upwork.com/freelancers/~017752a03bdc66874d)
-[![Website](https://img.shields.io/badge/Website-wixfull.com-orange?style=flat&logo=googlechrome)](https://www.wixfull.com)
-[![Telegram](https://img.shields.io/badge/Telegram-@wixfullstudio-blue?style=flat&logo=telegram)](https://t.me/wixfullstudio)
+**Product engineer** · live software, account systems, and browser tools
 
----
+Two public products. Source stays private. Each repository below is a showcase.
 
-## 🧩 My Core Services
+[![Crypto Machine](https://img.shields.io/badge/Crypto_Machine-crypto--machine.space-f08724?style=for-the-badge)](https://crypto-machine.space)
+[![Type Translate](https://img.shields.io/badge/Type_Translate-Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/type-translate/klonnlegnegdpaeaanoakoheaclbomap)
 
----
-
-### ⚙️ Backend & Automation  
-[![Wix Studio](https://img.shields.io/badge/Backend-Wix%20Studio-000?logo=wix&logoColor=white)](https://www.wix.com/studio)
-[![Webhooks](https://img.shields.io/badge/Webhooks-Automated%20Triggers-blue)](#)
-[![API Orchestration](https://img.shields.io/badge/API-Orchestration%20%7C%20REST%20%2F%20OAuth-lightgrey)](#)
-
-- Full backend architecture using **Wix Studio (Velo)**  
-- Complex automation flows for real-time business logic  
-- Secure REST APIs, background jobs, and webhook pipelines  
+</div>
 
 ---
 
-### 🤖 AI Bots & Telegram  
-[![OpenAI](https://img.shields.io/badge/AI%20Engine-OpenAI-10a37f?logo=openai)](https://platform.openai.com/)
-[![Langchain](https://img.shields.io/badge/NLP-Langchain-green)](https://www.langchain.com/)
-[![Telegram](https://img.shields.io/badge/Telegram-WebApp%20UI%20%2B%20Moderation-2CA5E0?logo=telegram)](https://core.telegram.org/bots/webapps)
+## Public work
 
-- Intelligent bots powered by **GPT**, **Whisper**, and **Langchain**  
-- Telegram bots with custom UI (WebApp) and moderation systems  
-- Multilingual support, transcription, translation, filters  
-
----
-
-### 📉 Crypto Trading  
-[![Binance Futures](https://img.shields.io/badge/Exchange-Binance%20Futures-f3ba2f?logo=binance)](https://binance-docs.github.io/apidocs/futures/en/)
-[![Risk Management](https://img.shields.io/badge/Risk--Managed-Dynamic%20Logic-critical)](#)
-[![OpenAI](https://img.shields.io/badge/Signal%20Engine-GPT--4%20Analyzed-darkgreen)](#)
-
-- Automated bots for **Binance Futures** (USDT-margined pairs)  
-- Real-time signal generation using OpenAI + market indicators  
-- Built-in SL/TP, position sizing, notional checks, and recovery  
-
----
-
-### 🔌 API & Payment Integrations  
-[![Stripe](https://img.shields.io/badge/Payments-Stripe-blue?logo=stripe)](https://stripe.com/)
-[![HyperPay](https://img.shields.io/badge/Payments-HyperPay-lightblue)](https://www.hyperpay.com/)
-[![WayForPay](https://img.shields.io/badge/Payments-WayForPay-orange)](https://wayforpay.com/)
-[![Sync](https://img.shields.io/badge/External%20APIs-Synced%20%2F%20Webhook--Driven-yellow)](#)
-
-- End-to-end integrations with **Stripe**, **HyperPay**, **WayForPay**  
-- Secure OAuth token flow, custom webhooks, payment validation  
-- Real-time sync with external services or no-code platforms  
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Crypto Machine</h3>
+      <p>A futures reading service. One coin is checked on the 4-hour, 1-day, and 7-day horizons. A direction is published only when those checks clear the cutoff. An order is sent only to an exchange where a futures key is stored, and only while trading is on.</p>
+      <p>
+        <a href="https://crypto-machine.space"><img alt="Live site" src="https://img.shields.io/badge/Live-crypto--machine.space-f08724?style=flat-square"></a>
+        <a href="https://crypto-machine.space/panel"><img alt="Guide" src="https://img.shields.io/badge/Guide-panel-060405?style=flat-square"></a>
+        <a href="https://github.com/Vasooook/binance-ai-trading-bot"><img alt="Showcase" src="https://img.shields.io/badge/GitHub-showcase-181717?style=flat-square&logo=github"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Type Translate</h3>
+      <p>A Chrome extension for translation while typing and on selected text. A live overlay appears next to the field. The translation is inserted with one click. The extension works only on sites the user turns on.</p>
+      <p>
+        <a href="https://chromewebstore.google.com/detail/type-translate/klonnlegnegdpaeaanoakoheaclbomap"><img alt="Chrome Web Store" src="https://img.shields.io/badge/Chrome_Web_Store-Type_Translate-4285F4?style=flat-square&logo=googlechrome&logoColor=white"></a>
+        <a href="https://github.com/Vasooook/type-translate"><img alt="Showcase" src="https://img.shields.io/badge/GitHub-showcase-181717?style=flat-square&logo=github"></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
+## Crypto Machine
 
+Live product: **[https://crypto-machine.space](https://crypto-machine.space)**  
+Guide: **[https://crypto-machine.space/panel](https://crypto-machine.space/panel)**  
+Showcase: **[github.com/Vasooook/binance-ai-trading-bot](https://github.com/Vasooook/binance-ai-trading-bot)**
+
+Crypto Machine reads USDT perpetual futures and can send that reading to a Telegram chat the account administers. The public site is the product preview. The GitHub repository is documentation only.
+
+### What a visitor can open
+
+| Surface | What it is |
+| --- | --- |
+| [Landing](https://crypto-machine.space) | Product preview: the reading, venues, posts, trial, and plans |
+| [Guide](https://crypto-machine.space/panel) | How a coin is read, what a post means, and when an order is sent |
+| Cabinet | Account, keys, scan, Telegram settings, and billing after sign-in |
+
+### How a coin is read
+
+Each horizon runs the same independent checks. A direction is published only when the blend clears the cutoff. Below that, the horizon stays **flat**. The card names up to three reasons that can be verified. If an input is missing, that input is skipped.
+
+| Input | What the reading uses it for |
+| --- | --- |
+| Price | Recent direction and place in the range for that horizon |
+| Trade flow | Aggressive buying against aggressive selling |
+| Funding | Crowd lean. Positive funding is not a buy signal |
+| Open interest | Compression can mark a sharp move. It does not pick the side by itself |
+| Book and location | Spread, swing map, and the window that matches the horizon |
+| Headlines | Recorded when they name the coin. A headline does not flip the card |
+| Liquidation map | Used only where the venue publishes one for that pair |
+
+A reading uses **one exchange**. Prices from two venues are not combined. An account can enable Binance, Bybit, OKX, Bitget, and BingX.
+
+### What can arrive in Telegram
+
+| Post | Role |
+| --- | --- |
+| Scenario card | Three horizons. Direction, strength, target, and invalidation. No chart. The percent is a lean, not a win rate |
+| Swing or scalp | One chart and one plan. If both qualify, the other is a single line. One setup post per coin |
+| Briefing | Market context, at most once every four hours. It does not open a position |
+| Headline flash | A news item, at most once an hour. It does not change a card |
+
+### Account, trial, and orders
+
+1. Create an account on [crypto-machine.space](https://crypto-machine.space).
+2. Connect Telegram in the cabinet. That starts a **7-day trial**.
+3. Store a futures key for each enabled exchange. The key can trade USDT perpetuals. It cannot withdraw or transfer.
+4. Turn trading on only if orders should be sent.
+
+| Access | Length | Price |
+| --- | --- | --- |
+| Trial | 7 days | Free, after Telegram is connected |
+| Monthly | 30 days | 50 USDT |
+| Yearly | 365 days | 500 USDT |
+
+Payment is the exact USDT amount on the Tron network (TRC20) from the cabinet. The balance stays on the exchange. Withdrawals stay off.
+
+**An order is sent only where a futures key is stored, and only while trading is on.** A post is a reading. It is not an order by itself.
+
+> Not investment advice. A profit is possible. It is not promised. Futures can lose money, pay funding, or be liquidated.
 
 ---
 
-## Featured Projects
+## Type Translate
 
-### [`AI Guardian Bot`](https://github.com/Vasooook/ai-guardian-bot)
-> AI-driven Telegram moderator with OpenAI moderation, transcription, and multilingual support.  
-> **Stack**: Wix Studio Velo, Telegram WebApp, Whisper, GPT, WayForPay.
+Chrome Web Store: **[Type Translate](https://chromewebstore.google.com/detail/type-translate/klonnlegnegdpaeaanoakoheaclbomap)**  
+Showcase: **[github.com/Vasooook/type-translate](https://github.com/Vasooook/type-translate)**
 
-[![Status](https://img.shields.io/badge/Type-Private_Integration-blue?style=flat)]()
-[![Telegram Bot](https://img.shields.io/badge/Platform-Telegram-blue?logo=telegram)]()
-[![Hosted on Wix Studio](https://img.shields.io/badge/Hosted_on-Wix_Studio-000?logo=wix&logoColor=white)]()
+Type Translate is a Manifest V3 extension for people who write across languages in the browser. Type in one language, review the translation, and insert it without leaving the page.
+
+### What it does
+
+| Action | Behaviour |
+| --- | --- |
+| While typing | A live overlay appears next to the field. Review the translation, then insert it with one click |
+| On selection | Highlight text on an enabled site. A compact popup shows the translation |
+| Site control | The extension works only on websites turned on in the toolbar. It stays off everywhere else by default |
+| Languages | Source language can be detected. Typing and selection can use separate target languages |
+
+It is built for chat, email, and forms on sites the user enables, including freelance and mail workflows.
+
+### Plans published on the store
+
+| Plan | Allowance |
+| --- | --- |
+| Trial | 20,000 characters free per device |
+| Pro monthly | $9.99 / month, 500,000 characters |
+| Pro yearly | $95.99 / year, up to 600,000 characters per month |
+
+Sign-in is by email magic link. Checkout is handled by WayForPay. Store listing version at the time of this profile: **1.0.44**.
 
 ---
 
-### [`Binance AI Trading Bot`](https://github.com/Vasooook/binance-ai-trading-bot)
-> Crypto trading bot for intraday strategy with AI-generated signals and automated risk handling.  
-> **Stack**: OpenAI GPT, Binance API, Velo JS logic, risk control, order management.
+## Repository policy
 
-[![Status](https://img.shields.io/badge/Type-Intraday_AI_Trader-green?style=flat)]()
-[![Binance API](https://img.shields.io/badge/API-Binance-yellow?logo=binance)]()
-[![OpenAI](https://img.shields.io/badge/AI-OpenAI-222222?logo=openai)]()
+| Repository | Visibility | Contents |
+| --- | --- | --- |
+| [vasooook](https://github.com/Vasooook/vasooook) | Public | This profile README |
+| [binance-ai-trading-bot](https://github.com/Vasooook/binance-ai-trading-bot) | Public | Crypto Machine showcase. No application source |
+| [type-translate](https://github.com/Vasooook/type-translate) | Public | Type Translate showcase. No application source |
 
----
-
-## Contact & Collaboration
-
-[![Email](https://img.shields.io/badge/Email-symonovychv@gmail.com-blue?style=flat&logo=gmail&logoColor=white)](mailto:symonovychv@gmail.com)
-[![Website](https://img.shields.io/badge/Website-365jpg.art-orange?style=flat&logo=googlechrome)](https://www.365jpg.art)
-[![Upwork](https://img.shields.io/badge/Hire%20Me-Upwork-brightgreen?style=flat&logo=upwork)](https://www.upwork.com/freelancers/~017752a03bdc66874d)
-[![Telegram](https://img.shields.io/badge/Telegram-@studio365jpg-0088cc?style=flat&logo=telegram&logoColor=white)](https://t.me/studio365jpg)
+Application source, keys, and production configuration stay in private repositories.
 
 ---
 
-## GitHub Stats
+## Contact
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vasooook&show_icons=true&hide_border=true&theme=graywhite)](https://github.com/Vasooook)
+| Channel | Link |
+| --- | --- |
+| Crypto Machine | [crypto-machine.space](https://crypto-machine.space) |
+| Type Translate | [Chrome Web Store](https://chromewebstore.google.com/detail/type-translate/klonnlegnegdpaeaanoakoheaclbomap) |
+| GitHub | [@Vasooook](https://github.com/Vasooook) |
 
+<div align="center">
+
+[![Crypto Machine preview](https://github-readme-stats.vercel.app/api/pin/?username=Vasooook&repo=binance-ai-trading-bot&hide_border=true&bg_color=060405&title_color=f08724&text_color=f5f5f5&icon_color=d5b465)](https://github.com/Vasooook/binance-ai-trading-bot)
+[![Type Translate preview](https://github-readme-stats.vercel.app/api/pin/?username=Vasooook&repo=type-translate&hide_border=true&bg_color=060405&title_color=f08724&text_color=f5f5f5&icon_color=d5b465)](https://github.com/Vasooook/type-translate)
+
+</div>
